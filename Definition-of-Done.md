@@ -1,1 +1,1 @@
-Feature written and implemented with encompassing passing test.
+Feature written and implemented with encompassing passing tests.
