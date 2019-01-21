@@ -1,1 +1,1 @@
-Feature and test implemented, and tests passing.
+Feature written and implemented with encompassing passing test.
