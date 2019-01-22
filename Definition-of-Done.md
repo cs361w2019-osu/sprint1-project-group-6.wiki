@@ -1,4 +1,4 @@
-## The definition
+## The Definition
 _Feature written and implemented with encompassing passing tests._
 
 ### Within the context of User Stories
