@@ -22,3 +22,8 @@ _This user story is complete when the board shows the locations of hits on their
 As a user, I want to know when I have won/lost the game, so that I can reset and play again.
 
 _This user story is complete when the user is prompted with a win/loss message when either the user or the enemies win conditions are met_
+
+## User Story 6
+As a user, I want to be able to fire and know when I hit, missed, or sunk opponent's ship.
+
+_This user story is complete when user is be able to fire(attack),know whether it was a hit or missed,and notificed use if they sunk a ship.
