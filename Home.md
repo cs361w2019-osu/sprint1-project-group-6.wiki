@@ -1,1 +1,5 @@
-Welcome to the sprint1-project-group-6 wiki!
+# Welcome to the Group 6 - Sprint 1 wiki!
+
+### [Definition of Done](wiki/Definition-of-Done)
+
+### [User Stories](wiki/User-Stories)
