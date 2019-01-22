@@ -9,10 +9,16 @@ As a user, I want to be able to place my ships at the beginning of the game so t
 _This user story is complete when the player is able to place their own ship, one of each ship type (Minesweeper, Destroyer, Battleship) on their board within the constraints of the game (Horizontal and Vertical, Within Bounds)_
 
 ## User Story 3
-As a user, I want to be able to choose where I attack so I feel like I am in control.
+As a user, I want to be able to choose where I attack so I can defeat my opponent and win the game.
+
+_This user story is complete when the user is able to click on the enemies board and make attacks on enemy ships, receiving feedback when the attempted move is impossible_
 
 ## User Story 4
 As a user, I want to be able to have a board that is filled out and shows game information so I can make educated decisions.
 
+_This user story is complete when the board shows the locations of hits on their ships, and their enemies ships as well as the users misses_
+
 ## User Story 5
 As a user, I want to know when I have won/lost the game, so that I can reset and play again.
+
+_This user story is complete when the user is prompted with a win/loss message when either the user or the enemies win conditions are met_
