@@ -24,6 +24,11 @@ As a user, I want to know when I have won/lost the game, so that I can reset and
 _This user story is complete when the user is prompted with a win/loss message when either the user or the enemies win conditions are met_
 
 ## User Story 6
-As a user, I want to be able to attack opponent,and know when I hit, missed, or sunk opponent's ship.
+As a user, I want to be able to attack opponent, and know when I hit, missed, or sunk opponent's ship.
 
-_This user story is complete when user is be able to fire(attack),know whether it was a hit or missed,and notificed use if they sunk a ship.
+This user story is complete when user is be able to fire(attack),know whether it was a hit or missed, and notified use if they sunk a ship.
+
+## User Story 7
+As a user, I want to make sure I don't overlap ships.
+
+This user story is complete when error message occur if user try to place new ship "on top of" placed ship.
