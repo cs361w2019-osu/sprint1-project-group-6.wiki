@@ -1,4 +1,9 @@
 # Welcome to the Group 6 - Sprint 1 wiki!
+Group Members:
+* Eliza Nip
+* Prathyoosha Chaya
+* Theodore Schutfort
+* Trevor Jones
 
 ### [Definition of Done](wiki/Definition-of-Done)
 
