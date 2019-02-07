@@ -15,6 +15,6 @@
 ![design1en](https://user-images.githubusercontent.com/38013883/52398500-20688280-2a6e-11e9-91ac-77dad4c80921.jpg)
 
 ### Design 2:
-
+![design2en](https://user-images.githubusercontent.com/38013883/52398502-22cadc80-2a6e-11e9-8748-b2fc20f975ba.jpeg)
 
 ### Design 3:
