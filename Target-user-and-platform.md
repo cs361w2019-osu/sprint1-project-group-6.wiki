@@ -1,1 +1,0 @@
-Target user and platform
