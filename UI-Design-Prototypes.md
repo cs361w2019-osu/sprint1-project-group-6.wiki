@@ -9,3 +9,13 @@
 
 ### Design 3:
 ![sprint2design3-2](https://user-images.githubusercontent.com/19414488/52365233-e52d6b80-29fb-11e9-81ec-6e94bf13a67e.jpg)
+
+## Eliza Nip
+### Design 1:
+![](/Users/eliza3c23/Documents/design1.jpg)
+
+### Design 2:
+/Users/eliza3c23/Documents/design2.jpeg
+
+### Design 3:
+/Users/eliza3c23/Documents/design3.jpg
