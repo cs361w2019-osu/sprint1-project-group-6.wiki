@@ -18,4 +18,4 @@
 ![design2en](https://user-images.githubusercontent.com/38013883/52398502-22cadc80-2a6e-11e9-8748-b2fc20f975ba.jpeg)
 
 ### Design 3:
-![design3en](https://user-images.githubusercontent.com/38013883/52398504-23fc0980-2a6e-11e9-9ba4-f5ee1a026604.jpg)
+![design3en](https://user-images.githubusercontent.com/38013883/52398644-a4226f00-2a6e-11e9-83c1-c80c03e36044.jpeg)
