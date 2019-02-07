@@ -9,4 +9,4 @@ Group Members:
 
 ### [User Stories](wiki/User-Stories)
 
-### [UI Design Prototypes](wiki/UI Design Prototypes)
+### [UI Design Prototypes](wiki/UI-Design-Prototypes)
