@@ -9,6 +9,6 @@ Group Members:
 
 ### [User Stories](wiki/User-Stories)
 
-### [UI Design Prototypes](wiki/UI-Design-Prototypes)
-
 ### [UI Design Decisions](wiki/UI-Design-Decisions)
+
+### [UI Design Prototypes](wiki/UI-Design-Prototypes)
