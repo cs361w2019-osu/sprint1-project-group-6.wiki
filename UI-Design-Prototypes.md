@@ -12,10 +12,10 @@
 
 ## Eliza Nip
 ### Design 1:
-![design1en](https://user-images.githubusercontent.com/38013883/52398783-1430f500-2a6f-11e9-9a5c-7685e8663f67.jpeg)
+![design1en](https://user-images.githubusercontent.com/38013883/52398827-3f1b4900-2a6f-11e9-9cab-bc20cf74327b.jpeg)
 
 ### Design 2:
 ![design2en](https://user-images.githubusercontent.com/38013883/52398502-22cadc80-2a6e-11e9-8748-b2fc20f975ba.jpeg)
 
 ### Design 3:
-![design3en](https://user-images.githubusercontent.com/38013883/52398782-1430f500-2a6f-11e9-9142-0e62e029b217.jpeg)
+![design3en](https://user-images.githubusercontent.com/38013883/52398826-3f1b4900-2a6f-11e9-94a0-ca41e559452f.jpeg)
