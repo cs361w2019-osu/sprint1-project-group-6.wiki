@@ -12,10 +12,9 @@
 
 ## Eliza Nip
 ### Design 1:
-![](/Users/eliza3c23/Documents/design1.jpg)
+
 
 ### Design 2:
-/Users/eliza3c23/Documents/design2.jpeg
+
 
 ### Design 3:
-/Users/eliza3c23/Documents/design3.jpg
