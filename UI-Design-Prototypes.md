@@ -12,7 +12,7 @@
 
 ## Eliza Nip
 ### Design 1:
-![design1en](https://38013883/52398827-3f1b4900-2a6f-11e9-9cab-bc20cf74327b.jpeg)
+![design1en](https://user-images.githubusercontent.com/38013883/52398827-3f1b4900-2a6f-11e9-9cab-bc20cf74327b.jpeg)
 
 ### Design 2:
 ![design2en](https://user-images.githubusercontent.com/38013883/52398502-22cadc80-2a6e-11e9-8748-b2fc20f975ba.jpeg)
