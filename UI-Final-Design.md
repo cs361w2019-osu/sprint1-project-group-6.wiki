@@ -1,4 +1,4 @@
-Final 3 designs...
+# Final 3 designs:
 
 We voted on this design because we liked the idea of a score box that displays how many hits and sinks each player has. This will provide more information to allow the player to play the game better. We also liked the idea of a message box so that the player can understand what is happening better because it can be jarring since the ai performs its turn instantly.
 ![sprint2design2-2](https://user-images.githubusercontent.com/19414488/52365216-dc3c9a00-29fb-11e9-8a40-11f48e84379f.jpg)
@@ -11,3 +11,12 @@ We chose this design because we liked the idea of a tutorial button to explain t
 We chose this design because we liked the header with the reset button at the top being one solid bar. We also liked the idea of having the boards side by side because that fits a 16:9 desktop much better.
 ![design2tj](https://i.imgur.com/ubDYft1.jpg)
 
+# Final Design:
+## Blank:
+![sprint2finaldesignblank](https://user-images.githubusercontent.com/19414488/52509494-34ff6480-2bad-11e9-9919-7e1804525f74.jpg)
+
+## Regular:
+![sprint2finaldesignregular](https://user-images.githubusercontent.com/19414488/52509561-83acfe80-2bad-11e9-9e49-61f9798959fd.jpg)
+
+## Error:
+![sprint2finaldesignerror](https://user-images.githubusercontent.com/19414488/52509543-7263f200-2bad-11e9-8e9b-d05b3c6ce228.jpg)
