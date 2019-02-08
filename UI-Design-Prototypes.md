@@ -24,6 +24,6 @@
 ### Design 1:
 ![design1tj](https://i.imgur.com/atgmt4f.jpg)
 ### Design 2:
-![https://i.imgur.com/ubDYft1.jpg](design2tj)
+![design2tj](https://i.imgur.com/ubDYft1.jpg)
 ### Design 3:
 ![design3tj](https://i.imgur.com/zcP1DJS.jpg)
