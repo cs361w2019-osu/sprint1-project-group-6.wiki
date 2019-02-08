@@ -13,7 +13,7 @@ We chose this design because we liked the header with the reset button at the to
 
 # Final Design:
 ## Blank:
-![sprint2finaldesignblank](https://user-images.githubusercontent.com/19414488/52509494-34ff6480-2bad-11e9-9919-7e1804525f74.jpg)
+![sprint2finaldesignblank](https://user-images.githubusercontent.com/19414488/52509592-a17a6380-2bad-11e9-9a51-fa326a01f048.jpg)
 
 ## Regular:
 ![sprint2finaldesignregular](https://user-images.githubusercontent.com/19414488/52509561-83acfe80-2bad-11e9-9e49-61f9798959fd.jpg)
