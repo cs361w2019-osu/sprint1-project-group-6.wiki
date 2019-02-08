@@ -1,4 +1,6 @@
 Final 3 designs...
 
+We chose this design becacuse we liked the header with the reset button at the top being one solid bar. We also liked the idea of having the boards side by side because that fits a 16:9 desktop much better.
+![design2tj](https://i.imgur.com/ubDYft1.jpg)
 
 Merged design...
