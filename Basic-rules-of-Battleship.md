@@ -9,12 +9,13 @@
 *   No ships may be placed on another ship. 
 
 ## 2.AI 's turn to place the 3 ships somewhere on the board.
-  * Once the guessing begins, the players may not move the ships.
+* Once the guessing begins, the players may not move the ships.
 
 ## HIT:
-
+* If player have correctly selected a space that occupied by one of AIs' ships.
 
 ## MISSED:
-
+* If player selected a space that has no ship.
 
 ## SUNK:
+* 
