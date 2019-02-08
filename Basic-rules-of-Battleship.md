@@ -1,4 +1,4 @@
-How to play the Battleship:
+## How to play the Battleship:
 
 ##  1.Player places the 3 ships somewhere on the board. 
 *   The 3 ships are: **Battleship** (4), **Cruiser** (3) and **Destroyer** (2).
@@ -11,10 +11,10 @@ How to play the Battleship:
 ## 2.AI 's turn to place the 3 ships somewhere on the board.
   * Once the guessing begins, the players may not move the ships.
 
-HIT:
+## HIT:
 
 
-MISSED:
+## MISSED:
 
 
-SUNK:
+## SUNK:
