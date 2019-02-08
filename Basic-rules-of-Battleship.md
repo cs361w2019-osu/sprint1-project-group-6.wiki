@@ -18,4 +18,6 @@
 * If player selected a space that has no ship.
 
 ## SUNK:
-* 
+* When all of player's occupied space for one ship (2,3,4) have been hit.
+
+## 3.When all of one players' ship have been sunk, the game ends.
