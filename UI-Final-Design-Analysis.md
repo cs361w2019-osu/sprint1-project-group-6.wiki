@@ -8,6 +8,7 @@
 * Our "Tutorial" is not only helpful for first time player, it is also beneficial to players that forget how to play the game. They can reestablish their proficiency pretty easily.
 
 ## Errors:
-* Player would have a possibility of selecting space that has already been selected.In that case, an error message would appeared on the message box for player to view...
+* Player would have a possibility of selecting space that has already been selected.In that case, an error message would appeared on the message box for player to view. The message box is located on the bottom left of the page.With the size and the location of message box, player would not missed it.Player would see what they did wrong and make correction accordingly.
 
 ## Satisfaction:
+* Our design is simple and everyone friendly, everyone would have fun by playing it.
