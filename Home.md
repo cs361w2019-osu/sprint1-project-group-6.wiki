@@ -15,4 +15,4 @@ Group Members:
 
 ### [UI Final Design](wiki/UI-Final-Design)
 
-### [UI Final Design Analysis](wiki/UI Final Design Analysis)
+### [UI Final Design Analysis](wiki/UI-Final-Design-Analysis)
