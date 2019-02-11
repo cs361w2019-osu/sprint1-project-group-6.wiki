@@ -14,3 +14,5 @@ Group Members:
 ### [UI Design Prototypes](wiki/UI-Design-Prototypes)
 
 ### [UI Final Design](wiki/UI-Final-Design)
+
+### [UI Final Design Analysis](wiki/UI Final Design Analysis)
