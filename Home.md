@@ -9,7 +9,7 @@ Group Members:
 
 ### [User Stories](wiki/User-Stories)
 
-###[Sprint 3 User Story](wiki/Sprint-3-User-Story) 
+### [Sprint 3 User Story](wiki/Sprint-3-User-Story) 
 
 ### [UI Design Decisions](wiki/UI-Design-Decisions)
 
