@@ -1,4 +1,4 @@
-# Welcome to the Group 6 - Sprint 1 wiki!
+# Welcome to the Group 6 Wiki!
 Group Members:
 * Eliza Nip
 * Prathyoosha Chaya
