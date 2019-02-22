@@ -5,6 +5,7 @@ As a user, I want to have "captain's quarter" spot, so that the opponent's ship 
 * The sonar pulse is not effective to captain's quarter.
 * For minesweeper, player only need to hit once to sink it.
 * For battleships and destroyers, player needs to hit the same spot twice to consider as "hit".
+* For battleships and destroyers, the quarters is marked as missed the first time it is hit.
 ## Confirmation:
 * The opponent hits player's captain's quarter of minesweeper once.
 * Player's ship sunk.
