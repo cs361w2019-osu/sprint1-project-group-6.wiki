@@ -1,14 +1,17 @@
-# Feature:
+# Feature:New ship - Submarine
 ## Card:
+* As a user, 
 ## Conversation:
 ## Confirmation:
 
-# Feature:
+# Feature:New weapon - The space laser
 ## Card:
+* As a user, 
 ## Conversation:
 ## Confirmation:
 
-# Feature:
+# Feature:Fleet move
 ## Card:
+* As a user, 
 ## Conversation:
 ## Confirmation:
