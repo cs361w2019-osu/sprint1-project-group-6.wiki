@@ -10,6 +10,8 @@ Group Members:
 
 ### [Sprint 3 User Story](wiki/Sprint-3-User-Story) 
 
+### [Sprint 4 User Story](wiki/Sprint-4-User-Story)
+
 ### [UI Design Decisions](wiki/UI-Design-Decisions)
 
 ### [UI Design Prototypes](wiki/UI-Design-Prototypes)
