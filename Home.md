@@ -2,7 +2,6 @@
 Group Members:
 * Eliza Nip
 * Prathyoosha Chaya
-* Theodore Schutfort
 * Trevor Jones
 
 ### [Definition of Done](wiki/Definition-of-Done)
