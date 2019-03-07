@@ -19,3 +19,5 @@ Group Members:
 ### [UI Final Design](wiki/UI-Final-Design)
 
 ### [UI Final Design Analysis](wiki/UI-Final-Design-Analysis)
+
+### [UML Diagrams](wiki/UML-Diagrams)
