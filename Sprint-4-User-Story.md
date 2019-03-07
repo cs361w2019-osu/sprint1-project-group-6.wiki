@@ -1,6 +1,6 @@
 # Feature:New ship - Submarine
 ## Card:
-As a user, I want to have a new type of ship that takes five blocks on the grid called submarine. 
+As a user, I want to have a new type of ship that takes five blocks on the grid called submarine so that it can be placed below ships.
 ## Conversation:
 * It can be placed on the surface or it can be submerged.
 * It takes 5 blocks
@@ -13,7 +13,7 @@ As a user, I want to have a new type of ship that takes five blocks on the grid 
 
 # Feature:New weapon - The space laser
 ## Card:
-As a user, I want to have a new type of weapon that is different from the one we have is called space laser.
+As a user, I want to have a new type of weapon that is different from the one we have is called space laser so that I can attack both surface ship and submarine.
 ## Conversation:
 * It is an upgrade weapon that replaces the previous weapon.
 * It is fired from network of geostationary satellites.
@@ -28,7 +28,7 @@ As a user, I want to have a new type of weapon that is different from the one we
 
 # Feature:Fleet move
 ## Card:
-As a user, I want to be able to move with specified direction. 
+As a user, I want to have move command so that I would be able to move with specified direction 
 ## Conversation:
 * Player can make a move, each ship on the grid will move one position.
 * Player can specify direction of move (North,South,East,West)
