@@ -16,7 +16,6 @@ As a user, I want to have a new type of ship that takes five blocks on the grid 
 As a user, I want to have a new type of weapon that is different from the one we have is called space laser so that I can attack both surface ship and submarine.
 ## Conversation:
 * It is an upgrade weapon that replaces the previous weapon.
-* It is fired from network of geostationary satellites.
 * It can hit both surface ship and sub that placed below.
 * Player will receive activation code after sinking the first opponent's ship.
 ## Confirmation:
