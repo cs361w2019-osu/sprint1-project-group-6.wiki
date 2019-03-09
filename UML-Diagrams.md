@@ -1,4 +1,5 @@
 # Class Diagram(Before)
+![UML - Class Diagram- Before (Sprint3)](https://user-images.githubusercontent.com/38013883/54064706-fec4fd00-41cb-11e9-9135-bbeac2e83caa.png)
 
 # Class Diagram(After)
 
